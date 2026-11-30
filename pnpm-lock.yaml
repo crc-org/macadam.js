@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@podman-desktop/api':
         specifier: ^1.18.0
-        version: 1.30.7
+        version: 1.31.0
       semver:
         specifier: ^7.7.3
         version: 7.8.6
@@ -387,8 +387,8 @@ packages:
     peerDependencies:
       typescript: ^3 || ^4 || ^5
 
-  '@podman-desktop/api@1.30.7':
-    resolution: {integrity: sha512-QoHZ+dTKc8xQwc/45GJs/FUzuXApby0KJGpihqt+br7GDHAqpwJp1sTjZrhUZ8v1pkWBrDdutKASEbRZLvUMqQ==}
+  '@podman-desktop/api@1.31.0':
+    resolution: {integrity: sha512-4aUPr1PLqoGIwC3L545mtntzFPWLz+19Ls12/jYzY/es9XAccuwPPvXBTUosW0JPhBwHxboSyLOpQ1vJxYrZ5w==}
 
   '@rollup/rollup-android-arm-eabi@4.68.8':
     resolution: {integrity: sha512-7l9FdeCGjhmMTVePgndK4t9u5tLR+VuTTMoyc0PscqZDdYjS07ZsQ0vQYsWsODu/ZZYPG7WVJwbUZ77n1hVT+w==}
@@ -2479,7 +2479,7 @@ snapshots:
       esquery: 1.7.0
       typescript: 5.9.3
 
-  '@podman-desktop/api@1.30.7': {}
+  '@podman-desktop/api@1.31.0': {}
 
   '@rollup/rollup-android-arm-eabi@4.68.8':
     optional: true
